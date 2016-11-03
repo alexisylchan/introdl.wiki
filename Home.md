@@ -9,3 +9,4 @@ Welcome to the introdl wiki!
 ## Other resources:
 * [Demos](http://cs.stanford.edu/people/karpathy/convnetjs/)
 * [Theory](http://cs.stanford.edu/people/karpathy/convnetjs/intro.html)
+* [Inspiration](http://ai-on.org/projects/)
