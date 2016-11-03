@@ -1,7 +1,9 @@
 Welcome to the introdl wiki!
 
 ## Questions:
-1. your question here
+1.  What type of Deep Learning model are you considering for the data?
+    - We are starting with a Multi-layer Perceptron (see ```demo/timeseries_rolling.ipynb```) and can add more complex models depending on what people's interests are
+
 
 
 ## Other resources:
