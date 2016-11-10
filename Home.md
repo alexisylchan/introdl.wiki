@@ -10,3 +10,4 @@ Welcome to the introdl wiki!
 * [Demos](http://cs.stanford.edu/people/karpathy/convnetjs/)
 * [Theory](http://cs.stanford.edu/people/karpathy/convnetjs/intro.html)
 * [Inspiration](http://ai-on.org/projects/)
+* [Deep Learning Papers](https://github.com/sbrugman/deep-learning-papers)
