@@ -5,6 +5,10 @@ Welcome to the introdl wiki!
     - We are starting with a Multi-layer Perceptron (see ```demo/timeseries_rolling.ipynb```) and can add more complex models depending on what people's interests are
 
 
+## Follow-up
+For those who went through the setup steps on 11/12/16:
+- Download tensorflow models here: https://drive.google.com/open?id=0BwfL0l7N-kliNzhuNWozUnQxeFU 
+- Create a folder named 'results' in introdl/demo/styletransfer
 
 ## Other resources:
 * [Demos](http://cs.stanford.edu/people/karpathy/convnetjs/)
