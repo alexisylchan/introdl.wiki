@@ -4,7 +4,6 @@ Welcome to the introdl wiki!
 1.  What type of Deep Learning model are you considering for the data?
     - We are starting with a Multi-layer Perceptron (see ```demo/timeseries_rolling.ipynb```) and can add more complex models depending on what people's interests are
 
-
 ## Follow-up
 For those who went through the setup steps on 11/12/16:
 - Download tensorflow models here: https://drive.google.com/open?id=0BwfL0l7N-kliNzhuNWozUnQxeFU 
@@ -16,3 +15,12 @@ For those who went through the setup steps on 11/12/16:
 * [Inspiration](http://ai-on.org/projects/)
 * [Deep Learning Papers](https://github.com/sbrugman/deep-learning-papers)
 * [Connection with Physics](https://www.youtube.com/watch?v=5MdSE-N0bxs)
+
+## NASA Datasets Suggestion
+* Images
+    * https://api.nasa.gov/api.html#EPIC 
+    * https://api.nasa.gov/api.html#MarsPhotos
+* Documents
+    * https://api.nasa.gov/api.html#patents
+* Sounds 
+    * https://api.nasa.gov/api.html#sounds 
