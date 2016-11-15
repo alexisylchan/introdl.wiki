@@ -15,3 +15,4 @@ For those who went through the setup steps on 11/12/16:
 * [Theory](http://cs.stanford.edu/people/karpathy/convnetjs/intro.html)
 * [Inspiration](http://ai-on.org/projects/)
 * [Deep Learning Papers](https://github.com/sbrugman/deep-learning-papers)
+* [Connection with Physics](https://www.youtube.com/watch?v=5MdSE-N0bxs)
