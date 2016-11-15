@@ -25,3 +25,9 @@ Deep learning can be applied to different types of data. Check out https://githu
     * https://api.nasa.gov/api.html#patents
 * Sounds 
     * https://api.nasa.gov/api.html#sounds 
+* Geometrical data
+    * http://hangar.openvsp.org/
+* Time series
+    * https://search.earthdata.nasa.gov/search/collection-details?p=C179003653-ORNL_DAAC&fst0=Atmosphere&fsm0=Clouds&fs10=Cloud+Amount%2FFrequency 
+
+Much more at data.nasa.gov
