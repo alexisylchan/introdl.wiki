@@ -17,7 +17,7 @@ For those who went through the setup steps on 11/12/16:
 * [Connection with Physics](https://www.youtube.com/watch?v=5MdSE-N0bxs)
 
 ## NASA Datasets Suggestion
-Deep learning can be applied to different types of data. Check out [deep learning papers](https://github.com/sbrugman/deep-learning-papers) and [Jason Toy's Creative AI list](https://github.com/jtoy/awesome-creativeai) for ideas on how to apply deep learning to the following NASA Datasets 
+Deep learning can be applied to different types of data. Check out [deep learning papers](https://github.com/sbrugman/deep-learning-papers) and [Creative AI list](https://github.com/jtoy/awesome-creativeai) for ideas on how to apply deep learning to the following NASA Datasets 
 * Images
     * https://api.nasa.gov/api.html#EPIC 
     * https://api.nasa.gov/api.html#MarsPhotos
