@@ -8,6 +8,7 @@ Welcome to the introdl wiki!
 For those who went through the setup steps on 11/12/16:
 - Download tensorflow models here: https://drive.google.com/open?id=0BwfL0l7N-kliNzhuNWozUnQxeFU 
 - Create a folder named 'results' in introdl/demo/styletransfer
+- If you experienced Issue #16, read for workaround https://github.com/alexisylchan/introdl/issues/16 
 
 ## Other resources:
 * [Demos](http://cs.stanford.edu/people/karpathy/convnetjs/)
